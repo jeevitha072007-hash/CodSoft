@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body{
+    color: #333;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 50px;
+    background: #111;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav a {
+    color: white;
+    margin-left: 25px;
+    text-decoration: none;
+}
+
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url('https://images.unsplash.com/photo-1498050108023-c5249f4df085');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero button {
+    margin-top: 20px;
+    padding: 12px 30px;
+    font-size: 16px;
+    border: none;
+    background: #4CAF50;
+    color: white;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+/* FEATURES */
+.features {
+    padding: 100px 20px;
+    text-align: center;
+    background: #f9f9f9;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+/* ✅ THIS IS THE IMPORTANT PART */
+.card {
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    width: 200px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    font-weight: bold;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    background: #4CAF50;
+    color: white;
+}
+
+.about, .contact {
+    padding: 40px;
+    text-align: center;
+}
+
+footer {
+    background: #111;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+.about p {
+    max-width: 600px;
+    margin: auto;
+}
+html {
+    scroll-behavior: smooth;
+}
